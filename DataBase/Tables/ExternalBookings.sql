@@ -1,0 +1,9 @@
+CREATE TABLE ExternalBookings (
+    Id INT IDENTITY PRIMARY KEY,
+    PropertyId INT FOREIGN KEY REFERENCES Properties(Id),
+    StartDate DATE NOT NULL,
+    EndDate DATE NOT NULL,
+    GuestName NVARCHAR(200),
+    Source NVARCHAR(100),
+    CreatedAt DATETIME2 DEFAULT SYSDATETIME()
+);

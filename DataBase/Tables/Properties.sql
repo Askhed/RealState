@@ -1,0 +1,10 @@
+
+CREATE TABLE Properties (
+    Id INT IDENTITY PRIMARY KEY,
+    Title NVARCHAR(200),
+    Description NVARCHAR(MAX),
+    Address NVARCHAR(500),
+    AirbnbIcalUrl NVARCHAR(1000),
+    ExternalIcalUrlKey UNIQUEIDENTIFIER DEFAULT NEWID(),
+    CreatedAt DATETIME2 DEFAULT SYSDATETIME()
+);
